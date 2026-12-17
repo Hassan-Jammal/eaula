@@ -429,6 +429,7 @@ const partners = [
     { icon: "sheraton", alt: "Sheraton MOE Logo" },
     { icon: "arjaan-rotana-dubai", alt: "Arjaan Rotana Dubai Logo" },
     { icon: "aloft", alt: "ALoft Logo" },
+    { icon: "radisson-blu", alt: "Radisson Blu Logo" },
 
     { icon: "joujou", alt: "JouJou Logo" },
     { icon: "seafu", alt: "Seafu Logo" },
@@ -599,7 +600,6 @@ const partners = [
     { icon: "nelsons", alt: "Nelsons Logo" },
     { icon: "ola-nata", alt: "Ola Nata Logo" },
     { icon: "pregos", alt: "Pregos Logo" },
-    { icon: "radisson-blu", alt: "Radisson Blu Logo" },
 ]
 
 const { selectedCountry, detectCountry, countriesData } = useCountry();
